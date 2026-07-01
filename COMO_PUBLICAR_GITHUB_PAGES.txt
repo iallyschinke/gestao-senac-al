@@ -1,0 +1,34 @@
+PASSO A PASSO PARA PUBLICAR NO GITHUB PAGES
+
+1) Abra a pasta gestao-senac1 no VS Code.
+
+2) No terminal, confira se está dentro da pasta certa:
+   pwd
+
+3) Instale e teste:
+   npm install
+   npm run build
+
+4) Envie para o GitHub:
+   git add .
+   git commit -m "corrige deploy do GitHub Pages"
+   git branch -M main
+   git push -u origin main
+
+5) No GitHub, entre no repositório gestao-senac1.
+
+6) Vá em:
+   Settings > Pages
+
+7) Em Build and deployment, selecione:
+   Source: GitHub Actions
+
+8) Vá na aba Actions e aguarde o deploy ficar verde.
+
+9) Acesse:
+   https://iallyschinke.github.io/gestao-senac11/
+
+IMPORTANTE:
+- Não use "Deploy from a branch" para esse projeto Vite/React.
+- Use "GitHub Actions".
+- O vite.config.ts já está com base correta: /gestao-senac11/

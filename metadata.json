@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Chaves",
+  "description": "Sistema inteligente para gerenciamento e controle de chaves de salas de aula, ar-condicionado, projetores e relatórios acadêmicos",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
